@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi sitio web | Contacto</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__content">
+      <a class="header__logo" href="index.html">Mi sitio web</a>
+      <nav class="nav">
+        <a class="nav__link" href="index.html">Inicio</a>
+        <a class="nav__link" href="servicios.html">Servicios</a>
+        <a class="nav__link" href="resenas.html">Reseñas</a>
+        <a class="nav__link nav__link--active" href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container section">
+    <h1 class="section__title">Contacto</h1>
+    <p class="section__text">Si tienes alguna pregunta, puedes escribirnos.</p>
+    <form class="form" action="#" method="get">
+      <label class="form__label" for="nombre">Nombre</label>
+      <input class="form__input" id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+      <label class="form__label" for="correo">Correo electrónico</label>
+      <input class="form__input" id="correo" name="correo" type="email" placeholder="tu@correo.com" required>
+      <label class="form__label" for="mensaje">Mensaje</label>
+      <textarea class="form__input form__input--area" id="mensaje" name="mensaje" placeholder="Escribe tu mensaje" required></textarea>
+      <button class="button" type="submit">Enviar</button>
+    </form>
+  </main>
+  <footer class="footer"><p class="footer__text">© 2026 Mi sitio web</p></footer>
+</body>
+</html>
